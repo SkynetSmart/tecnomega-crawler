@@ -1,0 +1,12 @@
+{
+  "GYE": {
+    "ciudad": "Guayaquil",
+    "verificado": true,
+    "orden": 1
+  },
+  "UIO": {
+    "ciudad": "Quito",
+    "verificado": true,
+    "orden": 2
+  }
+}

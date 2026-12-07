@@ -1,0 +1,12 @@
+{
+  "Quito": {
+    "ciudad": "Quito",
+    "verificado": true,
+    "orden": 1
+  },
+  "Guayaquil": {
+    "ciudad": "Guayaquil",
+    "verificado": true,
+    "orden": 2
+  }
+}

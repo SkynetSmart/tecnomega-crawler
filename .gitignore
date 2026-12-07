@@ -1,0 +1,29 @@
+# Credenciales y secretos
+.env
+.session/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Capturas reales (contienen datos de sesión, muy pesadas)
+tests/fixtures/intcomex_busqueda_captura.html
+
+# Resultados de cotizaciones
+output/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store

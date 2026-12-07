@@ -1,0 +1,32 @@
+{
+  "G1": {
+    "ciudad": "Guayaquil",
+    "sucursal": "Norte",
+    "verificado": true,
+    "orden": 1
+  },
+  "G2": {
+    "ciudad": "Guayaquil",
+    "sucursal": "Sur",
+    "verificado": true,
+    "orden": 2
+  },
+  "S3": {
+    "ciudad": "Quito",
+    "sucursal": "Matriz",
+    "verificado": true,
+    "orden": 3
+  },
+  "S2": {
+    "ciudad": "Quito",
+    "sucursal": "Colón",
+    "verificado": true,
+    "orden": 4
+  },
+  "S5": {
+    "ciudad": "Quito",
+    "sucursal": "Sur",
+    "verificado": true,
+    "orden": 5
+  }
+}

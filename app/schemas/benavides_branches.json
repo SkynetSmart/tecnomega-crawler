@@ -1,0 +1,21 @@
+{
+  "B01PAU": {
+    "ciudad": "Paute",
+    "sucursal": "Bodega 01",
+    "verificado": true,
+    "ignorar": true,
+    "orden": 9
+  },
+  "B02CUE": {
+    "ciudad": "Cuenca",
+    "sucursal": "Bodega 02",
+    "verificado": true,
+    "orden": 1
+  },
+  "B03CUE": {
+    "ciudad": "Cuenca",
+    "sucursal": "Bodega 03",
+    "verificado": true,
+    "orden": 2
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "CDTERMIK": {
+    "ciudad": "Quito",
+    "sucursal": "(UIO)",
+    "verificado": true,
+    "orden": 1
+  },
+  "CDBOSQUE": {
+    "ciudad": "Quito",
+    "sucursal": "Bodega Bosque",
+    "verificado": true,
+    "orden": 2
+  },
+  "CDGARZOT": {
+    "ciudad": "Guayaquil",
+    "sucursal": "(GYE)",
+    "verificado": true,
+    "orden": 3
+  },
+  "BODEXTER": {
+    "ciudad": "Guayaquil",
+    "sucursal": "Bodega Externa",
+    "verificado": true,
+    "orden": 4
+  }
+}
